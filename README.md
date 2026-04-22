@@ -71,9 +71,3 @@ house-price-analysis/
 ├── House_Price_Analysis.ipynb
 └── README.md
 ```
-
-
-
-## License
-
-MIT License
